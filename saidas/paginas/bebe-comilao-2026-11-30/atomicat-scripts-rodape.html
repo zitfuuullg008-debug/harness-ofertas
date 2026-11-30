@@ -1,0 +1,107 @@
+<script>
+/* Links do checkout escritos direto na página: passam para o checkout Atomify (na hora e no clique) */
+(function () {
+  var DE = "https://pagamento.revitamulher.online/", PARA = "https://checkout.atomify.com.br/";
+  function f() { document.querySelectorAll('a[href*="pagamento.revitamulher.online/pay/"]').forEach(function (a) { a.href = a.href.replace(DE, PARA); }); }
+  f();
+  document.addEventListener("DOMContentLoaded", f);
+  setTimeout(f, 1500);
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="pagamento.revitamulher.online/pay/"]') : null;
+    if (a) a.href = a.href.replace(DE, PARA);
+  }, true);
+})();
+</script>
+<script>
+/* Bebê Comilão: compra pelo checkout próprio (Pagar.me) em vez da Hotmart. Cada plano vai para o seu checkout. */
+(function () {
+  var PLANOS = { "az3oj3eq": "https://checkout.atomify.com.br/pay/QAS7VSJ2PH", "z8rf46lo": "https://checkout.atomify.com.br/pay/U2CJ6F2PXA" };
+  var PADRAO = PLANOS["az3oj3eq"];
+  var FAQ = "Sim. O pagamento é processado pela Pagar.me, do grupo Stone, uma das maiores empresas de pagamento do Brasil. Você pode pagar com Pix ou cartão de crédito, seus dados ficam protegidos e você tem 30 dias de garantia.";
+  function destino(href) {
+    var m = /[?&]off=([a-z0-9]+)/i.exec(href || "");
+    return (m && PLANOS[m[1]]) || PADRAO;
+  }
+  function fix() {
+    document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function (a) { a.href = destino(a.getAttribute("href")); });
+    document.querySelectorAll(".passo-txt p, .acesso-txt p").forEach(function (p) {
+      if (p.innerHTML.indexOf("pela Hotmart") > -1) p.innerHTML = p.innerHTML.replace("pela Hotmart", "no checkout seguro");
+    });
+    document.querySelectorAll(".faq-answer").forEach(function (d) {
+      if (d.textContent.indexOf("Hotmart") > -1) d.textContent = FAQ;
+    });
+  }
+  fix();
+  document.addEventListener("DOMContentLoaded", fix);
+  setTimeout(fix, 1500);
+  setTimeout(fix, 4000);
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="pay.hotmart.com"]') : null;
+    if (a) a.href = destino(a.getAttribute("href"));
+  }, true);
+})();
+</script>
+<script src="https://checkout.atomify.com.br/t.js?p=cmvb8vz6g000a8jw06eeon9kq" async></script>
+<script>
+(function(){const t=new Date(),d=String(t.getDate()).padStart(2,'0'),m=String(t.getMonth()+1).padStart(2,'0');document.getElementById('urgencia-txt').textContent='🔥 Oferta especial somente hoje '+d+'/'+m+'/'+t.getFullYear();})();
+</script>
+<script>
+(function(){var t=document.querySelector('.pratos-trilho'),p=document.querySelectorAll('.pratos-pontos i'),n=0,mexeu=0;
+function atual(){return Math.round(t.scrollLeft/(t.clientWidth+12))}
+t.addEventListener('scroll',function(){n=atual();p.forEach(function(e,i){e.classList.toggle('on',i===n)})},{passive:true});
+t.addEventListener('touchstart',function(){mexeu=1},{passive:true});
+setInterval(function(){if(!mexeu)t.scrollTo({left:((n+1)%p.length)*(t.clientWidth+12),behavior:'smooth'})},3500)})();
+</script>
+<script>
+window.addEventListener('scroll',()=>{const el=document.getElementById('progressBar');if(!el)return;const t=document.body.scrollHeight-window.innerHeight;el.style.width=Math.min((window.scrollY/t)*100,100)+'%';},{passive:true});
+(function(){const track=document.getElementById('carouselTrack');if(!track||track.dataset.cloned)return;const items=Array.from(track.children);items.forEach(i=>track.appendChild(i.cloneNode(true)));track.dataset.cloned='true';function upd(){const f=track.children[items.length];if(f)track.style.setProperty('--scroll-distance',f.offsetLeft+'px');}upd();track.style.animationPlayState='running';setTimeout(upd,300);setTimeout(upd,1000);window.addEventListener('resize',upd,{passive:true});})();
+(function(){const track=document.getElementById('depoCarouselTrack');if(!track||track.dataset.cloned)return;const items=Array.from(track.children);items.forEach(i=>track.appendChild(i.cloneNode(true)));track.dataset.cloned='true';function upd(){const f=track.children[items.length];if(f)track.style.setProperty('--depo-scroll-distance',f.offsetLeft+'px');}upd();track.style.animationPlayState='running';setTimeout(upd,300);setTimeout(upd,1000);window.addEventListener('resize',upd,{passive:true});})();
+document.querySelectorAll('.faq-question').forEach(btn=>{btn.addEventListener('click',function(){const item=this.closest('.faq-item');const open=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));if(!open)item.classList.add('open');});});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const id=a.getAttribute('href').slice(1);const t=document.getElementById(id);if(t)t.scrollIntoView({behavior:'smooth',block:'start'});});});
+(function(){
+  const lists=document.querySelectorAll('.checklist, .demo-check');
+  if(!('IntersectionObserver' in window)){lists.forEach(l=>l.classList.add('animated'));return;}
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('animated');io.unobserve(e.target);}});},{threshold:.25});
+  lists.forEach(l=>io.observe(l));
+})();
+</script>
+<script>
+(function(){
+  var s=document.getElementById('stick'),o=document.getElementById('plano-completo'),seen=false;
+  /* Barra so aparece depois que a pessoa ROLOU ate o plano completo (fotos lazy sem altura no
+     carregamento faziam o plano "aparecer" na tela e a barra subir cedo demais). */
+  function u(){
+    if(!seen && window.scrollY>400 && o.getBoundingClientRect().top < window.innerHeight*0.75) seen=true;
+    s.classList.toggle('show',seen);
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    var sel='.rz-card,.ideal-card-wrap,.bonus-card,.calc-box,.gar-item,.passo,.autoridade-inner,.produto-inner,.plano-rec-card,.prat-img,.demo-check li';
+    document.querySelectorAll(sel).forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--d',((i%3)*.07)+'s');io.observe(el)});
+  }
+  window.addEventListener('scroll',u,{passive:true});u();
+  var big=document.getElementById('calcLucro');
+  if(big){new MutationObserver(function(){big.classList.remove('bump');void big.offsetWidth;big.classList.add('bump')}).observe(big,{childList:true,characterData:true,subtree:true})}
+})();
+</script>
+<script>
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(!('IntersectionObserver' in window)||reduz)return;
+  // títulos e etiquetas entram subindo
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+  document.querySelectorAll('section:not(.hero) h2,.bridge-titulo,section:not(.hero) .eyebrow').forEach(function(el){el.classList.add('rv');io.observe(el)});
+  // números que contam até o valor quando aparecem
+  var cont=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;cont.unobserve(e.target);
+    var el=e.target,alvo=+el.dataset.count,t0=null;
+    function passo(t){t0=t0||t;var p=Math.min((t-t0)/1100,1),v=Math.round(alvo*(1-Math.pow(1-p,3)));
+      el.textContent=v.toLocaleString('pt-BR');if(p<1)requestAnimationFrame(passo)}
+    requestAnimationFrame(passo)})},{threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(function(el){cont.observe(el)});
+  // carrosséis e botões pulsando só enquanto estão na tela (economiza bateria)
+  var pausa=new IntersectionObserver(function(es){es.forEach(function(e){
+    e.target.style.animationPlayState=e.isIntersecting?'running':'paused'})},{rootMargin:'120px'});
+  document.querySelectorAll('.carousel-track,.depo-carousel-track,.btn-pulse').forEach(function(el){pausa.observe(el)});
+})();
+</script>
