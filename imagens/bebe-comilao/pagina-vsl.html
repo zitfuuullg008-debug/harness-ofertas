@@ -431,5 +431,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click'
 (function(){var s=document.getElementById("stick"),v=document.getElementById("vsl-wrap");if(!s||!v||!("IntersectionObserver" in window))return;
 new IntersectionObserver(function(e){s.classList.toggle("no-topo",e[0].isIntersecting)},{threshold:.15}).observe(v);})();
 </script>
+<style>.hero h1{font-size:clamp(25px,6.9vw,31px)!important;line-height:1.12!important}.vsl-wrap{max-width:330px!important;width:84%!important}</style>
 </body>
 </html>
