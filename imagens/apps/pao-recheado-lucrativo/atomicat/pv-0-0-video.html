@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" c"width=device-width, initial-scale=1.0">
+<meta name="theme-color" c"#D98326">
+<meta http-equiv="x-dns-prefetch-control" c"on">
+<title>Pão Recheado Lucrativo — fature R$4.500 já no primeiro mês</title>
+<link rel="preconnect" href="https://zitfuuullg008-debug.github.io" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:17px;-webkit-text-size-adjust:100%}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;background:var(--creme);color:var(--marrom);overflow-x:hidden;max-width:460px;margin:0 auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%}
+:root{
+--creme:#FAEEDA;--creme-dark:#F0DDB8;--creme-line:#E7D2A8;
+--marrom:#3D2B1F;--marrom-light:#6B4F3A;--marrom-soft:#8A6C54;
+--laranja:#D98326;--laranja-dark:#B06E13;--laranja-mid:#FAC775;--laranja-soft:#FEF3DC;
+--verde:#3B6D11;--verde-dark:#2F5A0C;--preto:#1E1208;
+--branco:#FFFFFF;--cinza:#7A6754;
+--s1:8px;--s2:14px;--s3:22px;--s4:32px;--s5:44px;--s6:60px;
+--r-sm:12px;--r-md:18px;--r-lg:24px;--r-xl:30px;
+--sh-1:0 1px 3px rgba(61,43,31,.06),0 4px 16px rgba(61,43,31,.06);
+--sh-2:0 2px 6px rgba(61,43,31,.07),0 12px 32px rgba(61,43,31,.10);
+--sh-3:0 4px 12px rgba(61,43,31,.10),0 20px 48px rgba(61,43,31,.14);
+--px:17px;
+}
+section{padding:var(--s6) var(--px)}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(28px,7.6vw,35px);font-weight:900;line-height:1.14}
+h2{font-size:clamp(23px,6.2vw,27px);font-weight:800;line-height:1.2}
+h3{font-weight:800}
+p{text-wrap:pretty}
+.eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--laranja-dark)}
+.progress-bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--laranja),var(--verde));width:0%;z-index:9999;transition:width .1s linear}
+.urgencia-bar{background:var(--laranja);color:var(--marrom);text-align:center;padding:11px var(--px);font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:9px;line-height:1.4}
+.urgencia-dot{width:6px;height:6px;background:rgba(61,43,31,.45);border-radius:50%;flex-shrink:0;animation:pulse 1.8s ease-in-out infinite}
+.hero{padding:var(--s5) var(--px) var(--s6);text-align:center}
+.hero h1{margin-bottom:var(--s3)}
+.hero h1 em{font-style:normal;color:var(--laranja-dark)}
+.hero-pills{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0 0 var(--s4);text-align:left}
+.hero-pill{display:flex;align-items:center;gap:9px;background:var(--verde);border-radius:var(--r-sm);padding:11px 12px;box-shadow:0 2px 10px rgba(59,109,17,.2)}
+.hero-pill svg{flex-shrink:0;width:19px;height:19px;stroke:rgba(255,255,255,.92);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hero-pill span{font-size:13px;font-weight:700;color:#fff;line-height:1.3;letter-spacing:-.01em}
+.hero-img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r-lg);margin-bottom:var(--s4);display:block;background:var(--creme-dark)}
+.hero-sub{font-size:15.5px;line-height:1.68;color:var(--marrom-light);margin-bottom:var(--s4)}
+.hero-sub strong{color:var(--marrom);font-weight:800}
+.btn{display:block;width:100%;background:var(--verde);color:#fff;font-family:inherit;font-size:16px;font-weight:800;padding:18px 16px;border-radius:var(--r-sm);border:none;cursor:pointer;text-decoration:none;text-align:center;letter-spacing:.04em;text-transform:uppercase;line-height:1.25;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease;box-shadow:0 4px 16px rgba(59,109,17,.26);position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.06);box-shadow:0 8px 24px rgba(59,109,17,.32)}
+.btn:active{transform:translateY(0)}
+.btn-laranja{background:var(--laranja);color:var(--marrom);box-shadow:0 4px 18px rgba(217,131,38,.34)}
+.btn-laranja:hover{box-shadow:0 8px 26px rgba(217,131,38,.4)}
+.btn-shimmer::before{content:'';position:absolute;top:0;left:-100%;width:55%;height:100%;background:linear-gradient(105deg,transparent 20%,rgba(255,255,255,.22) 50%,transparent 80%);animation:shimmer 3.2s ease-in-out infinite}
+.btn-micro{font-size:13px;font-weight:600;color:var(--marrom-soft);text-align:center;margin-top:var(--s2);line-height:1.5;text-wrap:balance}
+.btn-pulse{animation:btnPulse 3s ease-in-out infinite}
+.dor{background:var(--marrom);text-align:center}
+.dor h2{color:#fff;margin-bottom:var(--s3)}
+.dor h2 em{font-style:normal;color:var(--laranja)}
+.dor p{font-size:15.5px;color:rgba(255,255,255,.74);line-height:1.7;margin-bottom:var(--s2);text-align:left}
+.dor p:last-child{margin-bottom:0}
+.dor strong{color:#fff;font-weight:800}
+.dor-img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:var(--r-md);margin:var(--s4) 0;background:rgba(255,255,255,.06)}
+.demo{padding-left:0;padding-right:0;text-align:center}
+.demo-inner{padding:0 var(--px)}
+.demo h2{margin-bottom:var(--s2)}
+.demo-topo{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--laranja-dark);margin-bottom:var(--s2)}
+.demo-sub{font-size:15px;color:var(--marrom-light);line-height:1.66;text-align:left}
+.demo-eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--laranja-dark);text-align:center;margin:var(--s5) 0 var(--s3)}
+.carousel-wrapper{width:100%;overflow:hidden;line-height:0;font-size:0;margin-bottom:var(--s5)}
+.carousel-track{display:flex;gap:12px;width:max-content;animation:scrollCarousel 18s linear infinite;animation-play-state:paused;will-change:transform}
+.carousel-item{flex:0 0 66vw;max-width:270px;border-radius:var(--r-md);overflow:hidden;background:var(--branco);box-shadow:var(--sh-1);display:flex;flex-direction:column}
+.carousel-item img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--creme-dark)}
+.carousel-cap{display:block;width:100%;padding:12px 10px 14px;text-align:center;font-size:13.5px;font-weight:800;color:var(--marrom);line-height:1.3;letter-spacing:-.01em}
+.carousel-cap span{display:block;margin-top:5px;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--laranja-dark)}
+.demo-check{list-style:none;text-align:left;padding:0 var(--px);margin-bottom:var(--s5)}
+.demo-check li{display:flex;align-items:flex-start;gap:12px;font-size:15px;color:var(--marrom);padding:8px 0;line-height:1.5;font-weight:600}
+.demo-cta{padding:0 var(--px)}
+.razoes{background:var(--marrom)}
+.razoes h2{color:#fff;text-align:center;margin-bottom:var(--s1)}
+.razoes h2 em{font-style:normal;color:var(--laranja)}
+.razoes-sub{font-size:14.5px;color:rgba(255,255,255,.6);text-align:center;line-height:1.65;margin-bottom:var(--s4)}
+.rz-card{background:var(--creme);border-radius:var(--r-md);padding:20px;margin-bottom:12px;box-shadow:var(--sh-2);display:flex;gap:14px;align-items:flex-start}
+.rz-emoji{width:42px;height:42px;background:var(--laranja-soft);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.rz-emoji svg{width:21px;height:21px;stroke:var(--laranja-dark);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.rz-card h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;font-weight:800;color:var(--marrom);line-height:1.32;margin-bottom:6px;letter-spacing:-.01em}
+.rz-card p{font-size:14.5px;color:var(--marrom-light);line-height:1.62}
+.rz-card b{color:var(--laranja-dark);font-weight:800}
+.razoes-cta{margin-top:var(--s4)}
+.calc h2{text-align:center;margin-bottom:var(--s1)}
+.calc-sub{font-size:14.5px;color:var(--marrom-light);text-align:center;line-height:1.6;margin-bottom:var(--s4)}
+.calc-box{background:var(--branco);border-radius:var(--r-xl);padding:26px 22px;border:1px solid var(--creme-line);box-shadow:var(--sh-2)}
+.calc-field{margin-bottom:var(--s3)}
+.calc-label{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:700;color:var(--marrom);margin-bottom:10px;gap:12px}
+.calc-label b{font-size:20px;font-weight:900;color:var(--laranja-dark);letter-spacing:-.02em;white-space:nowrap}
+.calc-range{width:100%;height:30px;-webkit-appearance:none;appearance:none;background:transparent;outline:none;cursor:pointer;margin:-12px 0}
+.calc-range::-webkit-slider-runnable-track{height:6px;background:var(--creme-dark);border-radius:100px}
+.calc-range::-moz-range-track{height:6px;background:var(--creme-dark);border-radius:100px}
+.calc-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;margin-top:-9px;width:24px;height:24px;background:var(--laranja);border:3px solid #fff;border-radius:50%;cursor:pointer;box-shadow:0 2px 8px rgba(217,131,38,.45)}
+.calc-range::-moz-range-thumb{width:24px;height:24px;background:var(--laranja);border:3px solid #fff;border-radius:50%;cursor:pointer;box-shadow:0 2px 8px rgba(217,131,38,.45)}
+.calc-conta{margin-top:var(--s3);border-top:1px solid var(--creme-line);padding-top:6px}
+.calc-linha{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:10px 2px;border-bottom:1px solid var(--creme-line);font-size:14px;line-height:1.35}
+.calc-linha span{color:var(--marrom-light);font-weight:600}
+.calc-linha span small{display:block;font-size:11.5px;font-weight:600;color:var(--marrom-soft);margin-top:2px}
+.calc-linha b{font-weight:800;color:var(--marrom);white-space:nowrap;font-size:15px}
+.calc-linha-neg b{color:#B03030}
+.calc-result{background:var(--laranja-soft);border-radius:var(--r-md);padding:22px 18px;text-align:center;margin-top:var(--s3)}
+.calc-res-big{font-size:44px;font-weight:900;color:var(--verde);letter-spacing:-.035em;line-height:1}
+.calc-res-big-lab{font-size:12px;font-weight:800;color:var(--marrom-soft);text-transform:uppercase;letter-spacing:.1em;margin-top:8px}
+.calc-frase{font-size:14.5px;font-weight:700;color:var(--laranja-dark);text-align:center;line-height:1.55;margin-top:var(--s3)}
+.calc-cta{margin-top:var(--s4)}
+.produto{background:var(--marrom);text-align:center}
+.produto-eyebrow{font-size:12px;font-weight:800;color:rgba(255,255,255,.62);text-transform:uppercase;letter-spacing:.14em;margin-bottom:var(--s3);line-height:1.5}
+.produto-inner{background:var(--creme);border-radius:var(--r-xl);padding:24px 22px 28px;box-shadow:var(--sh-3)}
+.produto-nome{font-family:'Playfair Display',Georgia,serif;font-size:27px;font-weight:900;color:var(--marrom);margin-bottom:8px;letter-spacing:-.02em;line-height:1.15}
+.produto-sub{font-size:14.5px;color:var(--marrom-light);line-height:1.6}
+.produto-divider{height:1px;background:var(--creme-line);margin:var(--s3) 0}
+.checklist{list-style:none;text-align:left}
+.checklist li{display:flex;align-items:flex-start;gap:12px;font-size:15px;color:var(--marrom);padding:11px 2px;border-bottom:1px solid var(--creme-line);line-height:1.45;font-weight:600}
+.checklist li:last-child{border-bottom:none;padding-bottom:0}
+.check-ico{width:22px;height:22px;background:var(--verde);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.check-ico svg{width:12px;height:12px;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;fill:none;display:block}
+.check-ico svg polyline{stroke-dasharray:18;stroke-dashoffset:18}
+.animated .check-ico svg polyline{animation:drawCheck .4s cubic-bezier(.22,1,.36,1) forwards}
+.animated li:nth-child(1) .check-ico svg polyline{animation-delay:0s}
+.animated li:nth-child(2) .check-ico svg polyline{animation-delay:.06s}
+.animated li:nth-child(3) .check-ico svg polyline{animation-delay:.12s}
+.animated li:nth-child(4) .check-ico svg polyline{animation-delay:.18s}
+.animated li:nth-child(5) .check-ico svg polyline{animation-delay:.24s}
+.animated li:nth-child(6) .check-ico svg polyline{animation-delay:.30s}
+.animated li:nth-child(7) .check-ico svg polyline{animation-delay:.36s}
+.animated li:nth-child(8) .check-ico svg polyline{animation-delay:.42s}
+.ideal-titulo{font-family:'Playfair Display',Georgia,serif;font-size:24px;font-weight:800;color:var(--marrom);text-align:center;line-height:1.24;margin-bottom:var(--s4);letter-spacing:-.02em}
+.ideal-card-wrap{margin-bottom:12px}
+.ideal-card{background:var(--branco);border:1px solid var(--creme-line);border-left:4px solid var(--laranja);border-radius:var(--r-md);padding:20px;display:flex;gap:14px;align-items:flex-start;box-shadow:var(--sh-1)}
+.card-icon-emoji{width:42px;height:42px;border-radius:12px;background:var(--laranja-soft);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.card-icon-emoji svg{width:21px;height:21px;stroke:var(--laranja-dark);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ideal-card h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;font-weight:800;color:var(--marrom);line-height:1.32;margin-bottom:6px;letter-spacing:-.01em}
+.ideal-card p{font-size:14.5px;color:var(--marrom-light);line-height:1.62}
+.ideal-cta{margin-top:var(--s4)}
+.bonus-bridge{background:var(--marrom);text-align:center;padding:var(--s6) var(--px) var(--s4)}
+.bridge-eyebrow{font-size:11.5px;color:rgba(255,255,255,.42);letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px;font-weight:800}
+.bridge-sub{font-size:15px;color:rgba(255,255,255,.6);margin-bottom:10px;font-style:italic}
+.bridge-titulo{font-family:'Playfair Display',Georgia,serif;font-size:40px;font-weight:900;color:#fff;letter-spacing:-.03em;line-height:1.06}
+.bonuses{background:var(--marrom);padding:0 var(--px) var(--s6)}
+.bonus-card{background:var(--creme);border-radius:var(--r-xl);overflow:hidden;margin-bottom:16px;box-shadow:var(--sh-3)}
+.bonus-img-area{background:var(--branco);width:100%;display:block;overflow:hidden;padding:18px 18px 0}
+.bonus-img-area img{width:100%;height:230px;display:block;object-fit:contain;object-position:center}
+.bonus-body{padding:20px 22px 24px;text-align:center}
+.bonus-num-tag{display:inline-block;background:var(--laranja);color:var(--marrom);font-size:11.5px;font-weight:800;padding:6px 16px;border-radius:100px;margin-bottom:12px;letter-spacing:.1em;text-transform:uppercase}
+.bonus-body h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:16.5px;font-weight:800;color:var(--marrom);line-height:1.3;margin-bottom:10px;letter-spacing:-.01em}
+.bonus-divider{height:1px;background:var(--creme-line);margin-bottom:12px}
+.bonus-body p{font-size:14.5px;color:var(--marrom-light);line-height:1.62}
+.depoimentos{text-align:center;padding-left:0;padding-right:0}
+.depo-topo{padding:0 var(--px);margin-bottom:var(--s4)}
+.depo-topo .eyebrow{display:block;margin-bottom:10px}
+.depo-topo h2{margin-bottom:12px}
+.depo-sub{font-size:14.5px;color:var(--marrom-light);line-height:1.62;max-width:34ch;margin:0 auto}
+.depo-contagem{display:inline-block;margin-top:16px;background:var(--laranja-soft);border:1px solid var(--creme-line);border-radius:100px;padding:9px 18px;font-size:13.5px;font-weight:700;color:var(--marrom-light);line-height:1.3}
+.depo-contagem b{color:var(--laranja-dark);font-weight:800}
+.depo-carousel-wrapper{width:100%;overflow:hidden}
+.depo-carousel-track{display:flex;gap:12px;width:max-content;animation:scrollDepo 34s linear infinite;animation-play-state:paused;will-change:transform}
+.depo-carousel-item{flex:0 0 84vw;max-width:352px;border-radius:var(--r-md);overflow:hidden;box-shadow:var(--sh-2);background:var(--branco);display:flex;flex-direction:column}
+.depo-legenda{padding:13px 15px 15px;text-align:left;border-top:1px solid var(--creme-line)}
+.depo-legenda strong{display:block;font-size:14.5px;font-weight:800;color:var(--marrom);line-height:1.3;letter-spacing:-.01em}
+.depo-legenda span{display:block;margin-top:3px;font-size:13px;font-weight:700;color:var(--verde);line-height:1.4}
+.depo-arraste{font-size:12.5px;font-weight:700;color:var(--marrom-soft);text-align:center;margin-top:12px;letter-spacing:.02em}
+.depo-carousel-item img{width:100%;aspect-ratio:1/1;object-fit:contain;display:block;background:var(--branco)}
+.depoimentos{font-size:17px}
+.depo-cta{margin-top:var(--s5);padding:0 var(--px)}
+.depo-placeholder{width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,var(--creme-dark),var(--creme-dark) 10px,var(--creme) 10px,var(--creme) 20px);color:var(--marrom-soft);font-size:12px;font-weight:800;text-align:center;padding:12px}
+.autoridade{padding-top:var(--s5)}
+.autoridade-inner{background:var(--branco);border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--sh-2);border:1px solid var(--creme-line)}
+.autoridade-inner>img{width:100%;height:auto;object-fit:contain;object-position:top center;display:block;background:var(--branco)}
+.autoridade-text{padding:24px}
+.autoridade-eyebrow{font-size:11.5px;color:var(--marrom-soft);font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px;text-align:center;line-height:1.5}
+.autoridade-nome{font-family:'Playfair Display',Georgia,serif;font-size:30px;font-weight:900;color:var(--laranja-dark);font-style:italic;letter-spacing:-.02em;margin-bottom:var(--s3);text-align:center}
+.autoridade-bio{font-size:15px;color:var(--marrom-light);line-height:1.72;margin-bottom:12px}
+.autoridade-bio:last-child{margin-bottom:0}
+.planos-bridge{text-align:center;padding:var(--s6) var(--px) var(--s3)}
+.planos-bridge p{font-family:'Playfair Display',Georgia,serif;font-size:21px;font-weight:700;color:var(--marrom);margin-bottom:10px;line-height:1.35}
+.arrow-bounce{display:inline-block;font-size:30px;color:var(--laranja);animation:arrowBounce 1.4s ease-in-out infinite;line-height:1}</style>
+</head>
+<body>
+<div class="progress-bar" id="progressBar"></div>
+<div class="urgencia-bar">
+<span class="urgencia-dot"></span>
+<span id="urgencia-txt">🔥 Condição especial por tempo limitado</span>
+<span class="urgencia-dot"></span>
+</div>
+
+<section class="hero">
+<div class="chuva-pao" aria-hidden="true"><span style="--x:6%;--t:42px;--d:13s;--a:-2s;--v:30px;--r:200deg">🥖</span><span style="--x:22%;--t:34px;--d:16s;--a:-9s;--v:-20px;--r:-160deg">🍞</span><span style="--x:38%;--t:38px;--d:14s;--a:-5s;--v:25px;--r:240deg">🥖</span><span style="--x:55%;--t:32px;--d:17s;--a:-12s;--v:-15px;--r:-200deg">🍞</span><span style="--x:70%;--t:44px;--d:12s;--a:-7s;--v:20px;--r:180deg">🥖</span><span style="--x:86%;--t:36px;--d:15s;--a:-1s;--v:-25px;--r:-220deg">🍞</span><span style="--x:14%;--t:30px;--d:18s;--a:-14s;--v:15px;--r:160deg">🍞</span><span style="--x:78%;--t:32px;--d:19s;--a:-4s;--v:-10px;--r:210deg">🥖</span></div>
+<h1>Pão recheado caseiro para <em>faturar R$4.500 já no primeiro mês</em>.</h1>
+<div class="hero-pills">
+<div class="hero-pill"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg><span>Margem de 400%</span></div>
+<div class="hero-pill"><svg viewBox="0 0 24 24"><path d="M3 17V11l16-6v12z"/><circle cx="8" cy="13" r="1"/><circle cx="14" cy="12" r="1"/></svg><span>10 recheios em vídeo</span></div>
+<div class="hero-pill"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Massa num dia só</span></div>
+<div class="hero-pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><span>Pago antes de assar</span></div>
+</div>
+<img loading="eager" fetchpriority="high" class="hero-img" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/hero-2.webp?v=14c96c7" alt="Pão Recheado Lucrativo: a massa, os 10 recheios e as receitas no celular" decoding="async">
+<p class="hero-sub">Você faz a massa <strong>num dia só</strong> e vende <strong>a semana inteira</strong>. As clientes pagam antes. Cada pão sai do forno <strong>quentinho</strong>. E na semana seguinte elas já estão pedindo de novo.</p>
+<a href="#oferta" class="btn">QUERO COMEÇAR A VENDER</a>
+<p class="btn-micro">🔓 Acesso imediato · 30 dias de garantia</p>
+</section>
+<section class="dor">
+<h2>Quem trabalha fora tenta <em>marmita e bolo de pote</em>. E desiste no primeiro mês.</h2>
+<p>A marmita pede fogão todo dia, antes do trabalho. Na segunda semana você já não aguenta.</p>
+<p>O bolo de pote tem cinco vendendo na mesma rua. Você faz no domingo, sobra metade na geladeira e o lucro vai junto pro lixo.</p>
+<p>O problema não é você. É o produto.</p>
+<img loading="lazy" class="dor-img" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/dor-1.webp?v=04231038" alt="Bolo de pote sobrando e marmitas empilhadas" decoding="async">
+<p>Pão recheado bonito, feito em casa, <strong>quase ninguém vende na sua rua</strong>. E todo mundo quer no café da manhã de domingo.</p>
+<p>E como você só assa o que já foi pago, <strong>não sobra nada e não tem prejuízo.</strong></p>
+</section>
+<section class="demo">
+<div class="demo-inner">
+<p class="demo-topo">No café da manhã · No lanche da firma · No domingo em família</p>
+<h2>Tudo o que você precisa para vender a sua primeira fornada já nesta semana.</h2>
+<p class="demo-sub">Do ponto da massa ao pão fechado sem vazar, tudo em vídeo, passo a passo. Fácil de seguir, <strong>mesmo que você nunca tenha feito pão na vida</strong>.</p>
+</div>
+<p class="demo-eyebrow">Os 10 recheios que você vai aprender</p>
+<div class="carousel-wrapper">
+<div class="carousel-track" id="carouselTrack">
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-1.webp?v=2f71fba3" alt="Pão recheado de calabresa com queijo" decoding="async"><b class="carousel-cap">Calabresa com queijo<span>salgado</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-2.webp?v=0b0aa3cb" alt="Pão recheado de frango com requeijão" decoding="async"><b class="carousel-cap">Frango com requeijão<span>salgado</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-3.webp?v=e80c2eb7" alt="Pão recheado de pizza" decoding="async"><b class="carousel-cap">Pizza<span>salgado</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-4.webp?v=d581b5ae" alt="Pão recheado de presunto e queijo" decoding="async"><b class="carousel-cap">Presunto e queijo<span>salgado</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-5.webp?v=b8aff332" alt="Pão recheado de carne seca com requeijão" decoding="async"><b class="carousel-cap">Carne seca com requeijão<span>salgado</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-6.webp?v=a6636ac5" alt="Pão recheado de bacon com cheddar" decoding="async"><b class="carousel-cap">Bacon com cheddar<span>salgado</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-7.webp?v=3bdd3dd3" alt="Pão recheado de goiabada com queijo" decoding="async"><b class="carousel-cap">Goiabada com queijo<span>doce</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-8.webp?v=42b8e3ea" alt="Pão recheado de chocolate" decoding="async"><b class="carousel-cap">Chocolate<span>doce</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-9.webp?v=f658d2f3" alt="Pão recheado de doce de leite com coco" decoding="async"><b class="carousel-cap">Doce de leite com coco<span>doce</span></b></div>
+<div class="carousel-item"><img loading="lazy" src="https://zitfuuullg008-debug.github.io/harness-ofertas/imagens/pao-recheado-lucrativo/demo-10.webp?v=2467d213" alt="Pão recheado de banana com canela" decoding="async"><b class="carousel-cap">Banana com canela<span>doce</span></b></div>
+</div>
+</div>
+<ul class="demo-check">
+<li><span class="check-ico"><svg viewBox="0 0 12 10"><polyline points="1.5,5 4.5,8.5 10.5,1.5"/></svg></span>Os 10 recheios em vídeo: 6 salgados e 4 doces, na mesma massa</li>
+<li><span class="check-ico"><svg viewBox="0 0 12 10"><polyline points="1.5,5 4.5,8.5 10.5,1.5"/></svg></span>A massa que você amassa pouco e monta num dia só</li>
+<li><span class="check-ico"><svg viewBox="0 0 12 10"><polyline points="1.5,5 4.5,8.5 10.5,1.5"/></svg></span>Como fechar o pão sem o recheio vazar no forno</li>
+<li><span class="check-ico"><svg viewBox="0 0 12 10"><polyline points="1.5,5 4.5,8.5 10.5,1.5"/></svg></span>O custo e o preço de cada sabor</li>
+</ul>
+<div class="demo-cta">
+<a href="#oferta" class="btn">QUERO COMEÇAR A VENDER</a>
+<p class="btn-micro">🔓 Você recebe tudo na hora, direto no seu e-mail</p>
+</div>
+</section>
+<section class="razoes">
+<h2>5 motivos que fazem o pão recheado <em>vender sozinho</em></h2>
+<p class="razoes-sub">Margem alta, pedido pago antes e cliente que volta toda semana.</p>
+<div class="rz-card">
+<span class="rz-emoji"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></span>
+<div><h3>R$6 para fazer. R$30 para vender.</h3><p>O pão custa perto de <b>R$6</b> e você vende por <b>R$30</b>: <b>sobram R$24 em cada pão</b>. É <b>4 vezes o que você gastou</b>.</p></div>
+</div>
+<div class="rz-card">
+<span class="rz-emoji"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></span>
+<div><h3>O Pix cai antes do forno</h3><p>Você fecha a lista e <b>só assa o que já foi pago</b>. Não sobra pão e não tem ingrediente perdido.</p></div>
+</div>
+<div class="rz-card">
+<span class="rz-emoji"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+<div><h3>Massa num dia só, venda a semana inteira</h3><p>Você monta os pães já recheados num dia e guarda no freezer. <b>Quando a encomenda chega, tira só os que foram pagos e assa no forno de casa.</b></p></div>
+</div>
+<div class="rz-card">
+<span class="rz-emoji"><svg viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 12V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 12v3a4 4 0 0 1-4 4H4"/></svg></span>
+<div><h3>Acaba, e ela pede de novo</h3><p>Pão é da semana. A cliente come no domingo e <b>na semana seguinte já quer de novo</b>. Você não precisa caçar cliente novo toda semana.</p></div>
+</div>
+<div class="rz-card">
+<span class="rz-emoji"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span>
+<div><h3>Um pão e já pagou</h3><p>Você investe R$27,90 hoje. <b>No primeiro pão vendido você já recebe R$30</b>. Pagou tudo e ainda sobrou.</p></div>
+</div>
+</section>
+<section class="calc">
+<h2>Faça a conta você mesma</h2>
+<p class="calc-sub">Mexa as bolinhas e veja quanto entra no fim do mês.</p>
+<div class="calc-box">
+<div class="calc-field">
+<label class="calc-label" for="calcVendas">Vendas por dia <b id="calcVendasVal">5</b></label>
+<input class="calc-range" type="range" id="calcVendas" min="1" max="15" step="1" value="5">
+</div>
+<div class="calc-field">
+<label class="calc-label" for="calcPreco">Preço do pão <b id="calcPrecoVal">R$ 30</b></label>
+<input class="calc-range" type="range" id="calcPreco" min="25" max="40" step="1" value="30">
+</div>
+<div class="calc-result">
+<div class="calc-res-big" id="calcLucro">R$ 4.500</div>
+<div class="calc-res-big-lab">você fatura no mês · <span id="calcFatDet">150 pães × R$ 30</span></div>
+</div>
+<div class="calc-conta">
+<div class="calc-linha"><span>Pães no mês</span><b id="calcPacotes">150</b></div>
+<div class="calc-linha-neg calc-linha"><span>Ingredientes<small>R$ 6 para fazer cada pão</small></span><b id="calcCusto">− R$ 900</b></div>
+<div class="calc-linha"><span>Sobra pra você<small>depois dos ingredientes</small></span><b id="calcFat">R$ 3.600</b></div>
+</div>
+<p class="calc-frase" id="calcFrase">São 5 pães por dia. Uma mensagem no grupo resolve.</p>
+</div>
+<div class="calc-cta"><a href="#oferta" class="btn">QUERO COMEÇAR A VENDER</a></div>
+</section>
