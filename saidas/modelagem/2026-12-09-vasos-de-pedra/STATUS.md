@@ -68,3 +68,4 @@
 - 11/12/2026 · BUMP +25 REELS LIGADO no checkout QQ6DLFMMFP (pedido dela no chat), com título, descrição, R$ 9,90 de R$ 47,90. Os 4 bumps estão ativos (Reels, Velas, Arranjos e Combo); o combo entrega /reels/app, /velas/app e /arranjos/app.
 - 10/12 10:03 · Bump +25 Reels LIGADO (pedido dela: "pode colocar esses mais 25 Reels"); app /reels/app conferido no ar (200, reel-01..25 abrem). Combo segue desligado.
 - 10/12 10:05 · Combo LIGADO (pedido dela). Os 4 bumps ligados no checkout QQ6DLFMMFP.
+- 11/12/2026 · Regra no Atomify Ads (painel Pastilhas/Sabonetes): RESETAR ORÇAMENTO 23:00 - VASOS DE PEDRA - ESCALA - R$300 (todo dia às 23h, campanhas com "VASOS DE PEDRA - ESCALA"). Ligada e simulada.
