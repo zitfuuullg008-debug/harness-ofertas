@@ -1,0 +1,158 @@
+# Conferência visual de previa.html
+
+### celular
+- imagens visíveis: 43 · sem texto alternativo: 0
+- fotos: 12 (em conferencia-visual/)
+### computador
+- imagens visíveis: 43 · sem texto alternativo: 0
+- fotos: 13 (em conferencia-visual/)
+
+## 146 problema(s), 0 aviso(s)
+- PROBLEMA celular: imagem QUEBRADA [depoimentos] img (não carregou) → WcDrorg9R9KKEPi5I7WCKJiu93/Pictures/lh67c/eiIGaE8191892.webp
+- PROBLEMA celular: imagem QUEBRADA [depoimentos] img (não carregou) → WcDrorg9R9KKEPi5I7WCKJiu93/Pictures/lh67c/BxoaYf8191892.webp
+- PROBLEMA celular: imagem [dor] dor-img cortada (imagem 1.00:1, caixa 1.33:1, cover)
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA celular: [demo] img passa da tela (269 a 527, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (539 a 796, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (808 a 1066, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (1078 a 1335, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (1347 a 1604, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (1616 a 1874, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (1886 a 2143, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (2155 a 2413, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (2425 a 2682, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (2694 a 2951, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (2963 a 3221, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (3233 a 3490, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (3502 a 3759, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (3771 a 4029, tela 390)
+- PROBLEMA celular: [demo] img passa da tela (4041 a 4298, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (340 a 667, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (679 a 1007, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (1019 a 1346, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (1358 a 1686, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (1698 a 2026, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (2717 a 3044, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (3056 a 3384, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (3396 a 3724, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (3736 a 4063, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (4075 a 4403, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (4415 a 4742, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (4754 a 5082, tela 390)
+- PROBLEMA celular: [depoimentos] img passa da tela (5094 a 5422, tela 390)
+- PROBLEMA celular: [demo] carousel-track passa da tela (direita em 4298, tela 390)
+- PROBLEMA celular: texto difícil de ler, [hero] btn-micro "🔓 Acesso imediato · 30 dias de garantia" contraste 4.2:1
+- PROBLEMA celular: texto difícil de ler, [demo] demo-topo "No pão · No queijo · Na sobremesa · No p" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [demo] demo-eyebrow "Os 8 sabores gourmet que você vai aprend" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [demo] span "doce" contraste 4.1:1
+- PROBLEMA celular: texto difícil de ler, [demo] span "refrescante" contraste 4.1:1
+- PROBLEMA celular: texto difícil de ler, [demo] span "agridoce" contraste 4.1:1
+- PROBLEMA celular: texto difícil de ler, [demo] btn-micro "🔓 Você recebe tudo na hora, direto no s" contraste 4.2:1
+- PROBLEMA celular: texto difícil de ler, [razoes] b "R$7,25" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [razoes] b "R$30" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [razoes] b "sobram R$22,75 no seu bolso" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [razoes] b "mais de 3x o que você gastou" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [razoes] b "sua geleia aguenta 12 meses fechada no a" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [razoes] b "2 meses na geladeira" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [razoes] b "sem você caçar cliente novo toda semana" contraste 3.6:1
+- PROBLEMA celular: texto difícil de ler, [razoes] b "Nada de doce estragando na bancada" contraste 3.6:1
+- PROBLEMA computador: imagem QUEBRADA [demo] img (não carregou) → WcDrorg9R9KKEPi5I7WCKJiu93/Pictures/lh67c/ByrJbN8131459.webp
+- PROBLEMA computador: imagem QUEBRADA [depoimentos] img (não carregou) → WcDrorg9R9KKEPi5I7WCKJiu93/Pictures/lh67c/eiIGaE8191892.webp
+- PROBLEMA computador: imagem QUEBRADA [depoimentos] img (não carregou) → WcDrorg9R9KKEPi5I7WCKJiu93/Pictures/lh67c/BxoaYf8191892.webp
+- PROBLEMA computador: imagem [dor] dor-img cortada (imagem 1.00:1, caixa 1.33:1, cover)
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [demo] img passa da caixa carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: imagem [depoimentos] img passa da caixa depo-carousel-wrapper e é cortada
+- PROBLEMA computador: [demo] img passa da tela (1256 a 1526, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (1538 a 1808, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (1820 a 2090, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (2102 a 2372, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (2666 a 2936, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (2948 a 3218, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (3230 a 3500, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (3512 a 3782, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (3794 a 4064, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (4076 a 4346, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (4358 a 4628, tela 1280)
+- PROBLEMA computador: [demo] img passa da tela (4640 a 4910, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (1138 a 1490, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (1502 a 1854, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (1866 a 2218, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (2230 a 2582, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (3322 a 3674, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (3686 a 4038, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (4050 a 4402, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (4414 a 4766, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (4778 a 5130, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (5142 a 5494, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (5506 a 5858, tela 1280)
+- PROBLEMA computador: [depoimentos] img passa da tela (5870 a 6222, tela 1280)
+- PROBLEMA computador: [demo] carousel-track passa da tela (direita em 4910, tela 1280)
+- PROBLEMA computador: texto difícil de ler, [hero] btn-micro "🔓 Acesso imediato · 30 dias de garantia" contraste 4.2:1
+- PROBLEMA computador: texto difícil de ler, [demo] demo-topo "No pão · No queijo · Na sobremesa · No p" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [demo] demo-eyebrow "Os 8 sabores gourmet que você vai aprend" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [demo] span "doce" contraste 4.1:1
+- PROBLEMA computador: texto difícil de ler, [demo] span "refrescante" contraste 4.1:1
+- PROBLEMA computador: texto difícil de ler, [demo] span "agridoce" contraste 4.1:1
+- PROBLEMA computador: texto difícil de ler, [demo] btn-micro "🔓 Você recebe tudo na hora, direto no s" contraste 4.2:1
+- PROBLEMA computador: texto difícil de ler, [razoes] b "R$7,25" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [razoes] b "R$30" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [razoes] b "sobram R$22,75 no seu bolso" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [razoes] b "mais de 3x o que você gastou" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [razoes] b "sua geleia aguenta 12 meses fechada no a" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [razoes] b "2 meses na geladeira" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [razoes] b "sem você caçar cliente novo toda semana" contraste 3.6:1
+- PROBLEMA computador: texto difícil de ler, [razoes] b "Nada de doce estragando na bancada" contraste 3.6:1
+
+As fotos estão nesta pasta: ABRA e olhe uma por uma (nada cortado, nada faltando, texto legível, botão visível) antes de mostrar para ela.
